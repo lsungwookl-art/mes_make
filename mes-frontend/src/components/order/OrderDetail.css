@@ -1,0 +1,176 @@
+.detail-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #475569;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.detail-empty-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  opacity: 0.4;
+}
+
+.order-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+}
+
+/* ── 헤더 ─────────────────────────────── */
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.detail-order-no {
+  font-size: 18px;
+  font-weight: 700;
+  color: #a5b4fc;
+  font-family: monospace;
+  margin: 0 0 4px;
+}
+
+.detail-customer {
+  font-size: 14px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.status-badge-lg {
+  border-radius: 12px;
+  padding: 5px 14px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.status-pending   { background: rgba(234,179,8,.15); color: #fde047; }
+.status-progress  { background: rgba(59,130,246,.15); color: #93c5fd; }
+.status-completed { background: rgba(34,197,94,.15);  color: #86efac; }
+.status-hold      { background: rgba(249,115,22,.15); color: #fdba74; }
+.status-cancelled { background: rgba(239,68,68,.15);  color: #fca5a5; }
+
+/* ── 진행률 ─────────────────────────────── */
+.detail-progress-section {
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detail-progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.detail-progress-rate {
+  font-size: 20px;
+  font-weight: 700;
+  color: #6366f1;
+}
+
+.detail-progress-bar {
+  height: 8px;
+  background: rgba(51, 65, 85, 0.8);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.detail-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  border-radius: 4px;
+  transition: width 0.6s ease;
+}
+
+.detail-qty-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.detail-qty-row strong {
+  color: #e2e8f0;
+}
+
+/* ── 상세 그리드 ─────────────────────────── */
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.detail-card {
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid rgba(51, 65, 85, 0.6);
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-card.full-width {
+  grid-column: 1 / -1;
+}
+
+.detail-label {
+  font-size: 11px;
+  color: #64748b;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.detail-value {
+  font-size: 14px;
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+.detail-value.mono {
+  font-family: monospace;
+  color: #a5b4fc;
+}
+
+.due-date-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dday-badge {
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.dday-badge.normal { background: rgba(100,116,139,.2); color: #94a3b8; }
+.dday-badge.warn   { background: rgba(234,179,8,.2); color: #fde047; }
+.dday-badge.over   { background: rgba(239,68,68,.2); color: #fca5a5; }
+
+/* ── 타임스탬프 ─────────────────────────── */
+.detail-timestamps {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  font-size: 11px;
+  color: #475569;
+  padding-top: 8px;
+  border-top: 1px solid rgba(51, 65, 85, 0.4);
+}

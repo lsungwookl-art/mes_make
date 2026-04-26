@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 14px;
+  background: #f5f6fa;
+  color: #1a1a2e;
+}
+
+button { font-family: inherit; cursor: pointer; }
+input, select, textarea { font-family: inherit; }
+a { text-decoration: none; color: inherit; }
+
+/* 공통 카드 */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+  padding: 20px;
+}
+
+/* 상태 배지 */
+.badge {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.badge-todo       { background: #edf2ff; color: #3b5bdb; }
+.badge-done       { background: #ebfbee; color: #2f9e44; }
+.badge-defect     { background: #fff5f5; color: #e03131; }
+
+/* 진행률 바 */
+.progress-wrap { background: #e9ecef; border-radius: 4px; height: 8px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, #4263eb, #7048e8); border-radius: 4px; transition: width .4s; }
+
+/* 스크롤바 */
+::-webkit-scrollbar        { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: #ced4da; border-radius: 3px; }

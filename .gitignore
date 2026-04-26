@@ -1,0 +1,13 @@
+# Maven build output
+mes-backend/target/
+
+# Node modules
+mes-frontend/node_modules/
+
+# Environment files
+mes-frontend/.env
+mes-frontend/.env.local
+
+# IDE
+.idea/
+*.iml

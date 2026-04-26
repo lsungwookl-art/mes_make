@@ -1,0 +1,91 @@
+.order-detail-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  overflow-y: auto;
+  padding: 2px;
+}
+
+/* 빈 상태 */
+.detail-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #adb5bd;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.detail-empty-icon { font-size: 40px; margin-bottom: 12px; opacity: .5; }
+
+/* 스탯 카드 3개 */
+.detail-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+
+.stat-label { font-size: 11px; color: #868e96; font-weight: 500; }
+.stat-value { font-size: 22px; font-weight: 700; color: #1a1a2e; }
+.stat-value.blue { color: #4263eb; }
+.stat-value.red  { color: #e03131; }
+
+/* 진행률 */
+.detail-progress-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detail-progress-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #495057;
+}
+
+.detail-progress-rate { font-size: 16px; font-weight: 700; color: #4263eb; }
+
+/* 업체 정보 그리드 */
+.detail-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.info-label {
+  font-size: 11px;
+  color: #868e96;
+  font-weight: 500;
+}
+
+.info-item span:last-child {
+  font-size: 13px;
+  color: #343a40;
+  font-weight: 500;
+}
+
+.mono { font-family: monospace; color: #4263eb; }
+
+/* PDF 섹션 */
+.detail-pdf-section { flex: 1; min-height: 300px; }
