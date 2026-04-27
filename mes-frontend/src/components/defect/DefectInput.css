@@ -1,0 +1,102 @@
+.defect-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+}
+
+.defect-input-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #343a40;
+}
+
+/* 유형 선택 */
+.defect-types {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 6px;
+}
+
+.defect-type-btn {
+  padding: 7px 4px;
+  border: 1.5px solid #dee2e6;
+  border-radius: 6px;
+  background: #f8f9fa;
+  font-size: 11px;
+  font-weight: 500;
+  color: #495057;
+  transition: all .15s;
+  text-align: center;
+}
+
+.defect-type-btn:hover { border-color: #4263eb; color: #4263eb; background: #edf2ff; }
+.defect-type-btn.selected { border-color: #4263eb; background: #4263eb; color: #fff; }
+
+/* 디스플레이 */
+.defect-display {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f1f3f5;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.defect-display-type { font-size: 12px; color: #868e96; }
+.defect-display-num  { font-size: 28px; font-weight: 700; color: #1a1a2e; letter-spacing: 2px; }
+.defect-display-unit { font-size: 13px; color: #868e96; }
+
+/* 숫자패드 */
+.numpad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.numpad-key {
+  background: #fff;
+  border: 1.5px solid #dee2e6;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #343a40;
+  transition: all .1s;
+  box-shadow: 0 1px 2px rgba(0,0,0,.06);
+}
+
+.numpad-key:hover  { background: #edf2ff; border-color: #4263eb; color: #4263eb; }
+.numpad-key:active { transform: scale(.95); }
+.key-clear { color: #e03131; border-color: #ffc9c9; background: #fff5f5; }
+.key-del   { color: #f76707; border-color: #ffd8a8; background: #fff9f0; }
+
+/* 저장 버튼 */
+.defect-save-btn {
+  width: 100%;
+  background: #4263eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background .15s;
+}
+
+.defect-save-btn:hover:not(:disabled) { background: #3451c7; }
+.defect-save-btn:disabled { opacity: .6; }
+
+.defect-saved-msg {
+  text-align: center;
+  font-size: 13px;
+  color: #2f9e44;
+  font-weight: 600;
+  padding: 4px;
+  animation: fadeIn .3s;
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }

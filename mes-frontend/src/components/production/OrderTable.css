@@ -1,0 +1,109 @@
+.order-table-wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.table-refresh-info {
+  font-size: 11px;
+  color: #adb5bd;
+  text-align: right;
+  padding: 0 4px 6px;
+}
+
+.table-section-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #495057;
+  padding: 8px 4px 4px;
+}
+
+.table-section-label.done { color: #2f9e44; }
+
+.table-scroll {
+  overflow-x: auto;
+  overflow-y: auto;
+  flex: 1;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.done-table-wrap { flex: none; max-height: 180px; margin-top: 4px; }
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.order-table thead tr {
+  background: #f1f3f5;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.order-table th {
+  padding: 9px 10px;
+  text-align: left;
+  font-weight: 600;
+  color: #495057;
+  white-space: nowrap;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.order-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #f1f3f5;
+  white-space: nowrap;
+  color: #343a40;
+}
+
+.order-row { cursor: pointer; transition: background .1s; }
+.order-row:hover { background: #f8f9fa; }
+.order-row.selected { background: #edf2ff; }
+.order-row.done-row { opacity: .65; cursor: default; }
+
+.fw-medium { font-weight: 600; }
+.mono { font-family: 'Courier New', monospace; font-size: 12px; color: #4263eb; }
+.text-right { text-align: right; }
+
+.std-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  padding: 2px;
+  opacity: .7;
+  transition: opacity .15s, transform .15s;
+}
+
+.std-btn:hover { opacity: 1; transform: scale(1.2); }
+
+.complete-btn {
+  background: #4263eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background .15s;
+}
+
+.complete-btn:hover { background: #3451c7; }
+
+.table-empty {
+  text-align: center;
+  color: #adb5bd;
+  padding: 40px;
+  font-size: 13px;
+}
+
+.done-table .order-table th { background: #f8fffe; }
+
+.table-loading {
+  text-align: center;
+  color: #adb5bd;
+  padding: 60px;
+}

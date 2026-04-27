@@ -1,0 +1,63 @@
+.main-page {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background: #f5f6fa;
+}
+
+.main-content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 생산현황 뷰 */
+.production-page-wrap {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  gap: 0;
+}
+
+.production-left {
+  flex: 1;
+  padding: 16px;
+  border-right: 1px solid #e9ecef;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.production-right {
+  flex: 1;
+  padding: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 불량대시보드 뷰 */
+.dashboard-page-wrap {
+  flex: 1;
+  padding: 20px 24px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 라인 미선택 상태 */
+.no-line-selected {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #adb5bd;
+  text-align: center;
+  gap: 12px;
+}
+
+.no-line-icon { font-size: 36px; }
+
+.no-line-selected p { font-size: 14px; line-height: 1.6; }
